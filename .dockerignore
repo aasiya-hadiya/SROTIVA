@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+README.md
+backend/.venv
+backend/__pycache__
+backend/**/__pycache__
+backend/.pytest_cache
+backend/*.db
+backend/*.sqlite*
+backend/tests
+frontend/node_modules
+frontend/dist
+frontend/.vite
