@@ -56,13 +56,13 @@ Experience the platform's healthcare supply intelligence dashboard and explore i
 
 The central dashboard provides an overview of medicine availability, inventory health, stockout exposure, expiry trends, and supply-chain indicators.
 
-![SROTIVA Main Dashboard]                                                                                                                                                                                             (<img width="1917" height="1017" alt="Screenshot 2026-12-08 222343" src="https://github.com/user-attachments/assets/67b1815e-bcd6-42be-b92a-2848bb238055" />)
+                                                                                                                                                                                            (<img width="1917" height="1017" alt="Screenshot 2026-12-08 222343" src="https://github.com/user-attachments/assets/67b1815e-bcd6-42be-b92a-2848bb238055" />)
 
 ### 02. Supply Intelligence in Action
 
 Explore how SROTIVA identifies inventory risks, highlights redistribution opportunities, and supports smarter healthcare supply decisions.
 
-![SROTIVA Platform Features]                                                                                                                                                                                         (<img width="1917" height="1017" alt="Screenshot 2026-12-08 222402" src="https://github.com/user-attachments/assets/6ebfb94e-e738-45bd-8287-e2b33a757b9d" />)
+                                                                                                                                                                                         (<img width="1917" height="1017" alt="Screenshot 2026-12-08 222402" src="https://github.com/user-attachments/assets/6ebfb94e-e738-45bd-8287-e2b33a757b9d" />)
 
 ---
 
