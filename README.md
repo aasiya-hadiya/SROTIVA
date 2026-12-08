@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_DEPLOYMENT_URL">🚀 Live Application</a> •
-  <a href="YOUR_LINKEDIN_POST_URL">💼 LinkedIn Showcase</a> •
+  <a href="https://srotiva.onrender.com/">🚀 Live Application</a> •
+
   <a href="https://github.com/aasiya-hadiya/SROTIVA">📂 GitHub Repository</a>
 </p>
 
@@ -42,7 +42,7 @@ Instead of treating inventory, procurement, and redistribution as separate activ
 ## 🚀 Explore the Live Platform
 
 <p align="center">
-  <a href="YOUR_DEPLOYMENT_URL">
+  <a href="https://srotiva.onrender.com/">
     <b>🌐 OPEN SROTIVA LIVE APPLICATION</b>
   </a>
 </p>
@@ -293,7 +293,7 @@ SROTIVA uses cloud infrastructure to make the application accessible beyond the 
 | Google Gemini API | AI decision intelligence |
 | Docker | Containerized application deployment |
 
-**Live application:** [Access SROTIVA](YOUR_DEPLOYMENT_URL)
+**Live application:** [Access SROTIVA](https://srotiva.onrender.com/)
 
 Production database persistence uses PostgreSQL rather than relying on temporary local application storage.
 
@@ -487,7 +487,7 @@ The platform brings together multiple stages of healthcare supply management int
 
 | Resource | Link |
 |---|---|
-| Live Application | [Explore SROTIVA]([(https://srotiva.onrender.com/)]) |
+| Live Application | [Explore SROTIVA]([https://srotiva.onrender.com/]) |
 | GitHub Repository | [View Source Code](https://github.com/aasiya-hadiya/SROTIVA) |
 
 
