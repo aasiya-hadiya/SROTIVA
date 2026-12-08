@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://srotiva.onrender.com/">🚀 Live Application</a> •
-
+  <a href="https://srotiva.onrender.com/">🚀 Live Application</a> 
   <a href="https://github.com/aasiya-hadiya/SROTIVA">📂 GitHub Repository</a>
 </p>
 
@@ -487,7 +486,7 @@ The platform brings together multiple stages of healthcare supply management int
 
 | Resource | Link |
 |---|---|
-| Live Application | [Explore SROTIVA]([https://srotiva.onrender.com/]) |
+| Live Application | [Explore SROTIVA](https://srotiva.onrender.com/) |
 | GitHub Repository | [View Source Code](https://github.com/aasiya-hadiya/SROTIVA) |
 
 
